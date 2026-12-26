@@ -1,0 +1,15 @@
+# 构建产物
+app/build/
+build/
+*.apk.tmp
+
+# 工具链
+dl/
+firmware-analysis/
+
+# 编辑器与系统
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
